@@ -1,0 +1,321 @@
+2025-10-01 14:28:46,028 - INFO - Components initialized successfully
+2025-10-01 14:28:46,029 - INFO - Starting MindSync Lite backend server...
+ * Serving Flask app 'app'
+ * Debug mode: on
+2025-10-01 14:28:46,135 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.1.15:8080
+2025-10-01 14:28:46,136 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-01 14:28:46,137 - INFO -  * Restarting with stat
+2025-10-01 14:28:46,771 - INFO - Components initialized successfully
+2025-10-01 14:28:46,772 - INFO - Starting MindSync Lite backend server...
+2025-10-01 14:28:46,796 - WARNING -  * Debugger is active!
+2025-10-01 14:28:46,808 - INFO -  * Debugger PIN: 380-516-937
+2025-10-01 14:28:52,126 - INFO - 127.0.0.1 - - [01/Oct/2025 14:28:52] "GET /health HTTP/1.1" 200 -
+2025-10-01 14:28:54,932 - INFO - 127.0.0.1 - - [01/Oct/2025 14:28:54] "GET /health HTTP/1.1" 200 -
+2025-10-01 14:30:51,712 - INFO - 127.0.0.1 - - [01/Oct/2025 14:30:51] "[33mGET /get_reels HTTP/1.1[0m" 404 -
+2025-10-02 11:41:39,068 - INFO - 127.0.0.1 - - [02/Oct/2025 11:41:39] "[33mGET /get_reels HTTP/1.1[0m" 404 -
+2025-10-02 11:41:57,908 - INFO - 127.0.0.1 - - [02/Oct/2025 11:41:57] "[33mGET /get_reels HTTP/1.1[0m" 404 -
+2025-10-02 11:41:58,662 - INFO - 127.0.0.1 - - [02/Oct/2025 11:41:58] "[33mGET /get_reels HTTP/1.1[0m" 404 -
+2025-10-02 11:42:06,105 - INFO - 127.0.0.1 - - [02/Oct/2025 11:42:06] "[33mGET /get_reels HTTP/1.1[0m" 404 -
+2025-10-02 11:42:06,303 - INFO - 127.0.0.1 - - [02/Oct/2025 11:42:06] "[33mGET /get_reels HTTP/1.1[0m" 404 -
+2025-10-02 11:42:07,167 - INFO - 127.0.0.1 - - [02/Oct/2025 11:42:07] "[33mGET /get_reels HTTP/1.1[0m" 404 -
+2025-10-02 11:42:13,545 - INFO - 127.0.0.1 - - [02/Oct/2025 11:42:13] "[33mGET /get_reels HTTP/1.1[0m" 404 -
+2025-10-02 11:43:44,045 - INFO -  * Detected change in '/Users/advikjaiswal/MindSync Lite/backend/app.py', reloading
+2025-10-02 11:43:44,277 - INFO -  * Restarting with stat
+2025-10-02 11:43:45,134 - INFO - Components initialized successfully
+2025-10-02 11:43:45,135 - INFO - Starting MindSync Lite backend server...
+2025-10-02 11:43:45,167 - WARNING -  * Debugger is active!
+2025-10-02 11:43:45,179 - INFO -  * Debugger PIN: 380-516-937
+2025-10-02 11:43:48,372 - INFO -  * Detected change in '/Users/advikjaiswal/MindSync Lite/backend/app.py', reloading
+2025-10-02 11:43:48,709 - INFO -  * Restarting with stat
+2025-10-02 11:43:50,176 - INFO - Components initialized successfully
+2025-10-02 11:43:50,178 - INFO - Starting MindSync Lite backend server...
+2025-10-02 11:43:50,228 - WARNING -  * Debugger is active!
+2025-10-02 11:43:50,247 - INFO -  * Debugger PIN: 380-516-937
+2025-10-02 11:44:06,894 - INFO -  * Detected change in '/Users/advikjaiswal/MindSync Lite/backend/app.py', reloading
+2025-10-02 11:44:07,024 - INFO -  * Restarting with stat
+2025-10-02 11:44:07,818 - INFO - Components initialized successfully
+2025-10-02 11:44:07,821 - INFO - Starting MindSync Lite backend server...
+2025-10-02 11:44:07,856 - WARNING -  * Debugger is active!
+2025-10-02 11:44:07,866 - INFO -  * Debugger PIN: 380-516-937
+2025-10-02 11:44:12,042 - INFO -  * Detected change in '/Users/advikjaiswal/MindSync Lite/frontend/streamlit_app.py', reloading
+2025-10-02 11:44:12,188 - INFO -  * Restarting with stat
+2025-10-02 11:44:12,874 - INFO - Components initialized successfully
+2025-10-02 11:44:12,876 - INFO - Starting MindSync Lite backend server...
+2025-10-02 11:44:12,906 - WARNING -  * Debugger is active!
+2025-10-02 11:44:12,917 - INFO -  * Debugger PIN: 380-516-937
+2025-10-02 11:44:16,106 - INFO -  * Detected change in '/Users/advikjaiswal/MindSync Lite/frontend/streamlit_app.py', reloading
+2025-10-02 11:44:16,240 - INFO -  * Restarting with stat
+2025-10-02 11:44:16,961 - INFO - Components initialized successfully
+2025-10-02 11:44:16,965 - INFO - Starting MindSync Lite backend server...
+2025-10-02 11:44:17,002 - WARNING -  * Debugger is active!
+2025-10-02 11:44:17,022 - INFO -  * Debugger PIN: 380-516-937
+2025-10-02 11:44:25,762 - INFO - 127.0.0.1 - - [02/Oct/2025 11:44:25] "GET /get_reels HTTP/1.1" 200 -
+2025-10-02 11:44:25,851 - INFO - File uploaded: test_lecture.mp3
+2025-10-02 11:44:40,621 - ERROR - Meme generation failed for chunk 1: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,621 - ERROR - Meme generation failed for chunk 2: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,621 - ERROR - Meme generation failed for chunk 3: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,621 - ERROR - Meme generation failed for chunk 4: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,621 - ERROR - Meme generation failed for chunk 5: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,621 - ERROR - Meme generation failed for chunk 6: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,621 - ERROR - Meme generation failed for chunk 7: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,621 - ERROR - Meme generation failed for chunk 8: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,621 - ERROR - Meme generation failed for chunk 9: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,621 - ERROR - Meme generation failed for chunk 10: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,621 - ERROR - Meme generation failed for chunk 11: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,621 - ERROR - Meme generation failed for chunk 12: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,621 - ERROR - Meme generation failed for chunk 13: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,621 - ERROR - Meme generation failed for chunk 14: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,621 - ERROR - Meme generation failed for chunk 15: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,621 - ERROR - Meme generation failed for chunk 16: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,621 - ERROR - Meme generation failed for chunk 17: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,621 - ERROR - Meme generation failed for chunk 18: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,621 - ERROR - Meme generation failed for chunk 19: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,621 - ERROR - Meme generation failed for chunk 20: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,621 - ERROR - Meme generation failed for chunk 21: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,621 - ERROR - Meme generation failed for chunk 22: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 23: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 24: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 25: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 26: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 27: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 28: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 29: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 30: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 31: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 32: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 33: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 34: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 35: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 36: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 37: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 38: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 39: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 40: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 41: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 42: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 43: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 44: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 45: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 46: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 47: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 48: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 49: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 50: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 51: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 52: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 53: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 54: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,622 - ERROR - Meme generation failed for chunk 55: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 56: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 57: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 58: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 59: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 60: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 61: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 62: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 63: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 64: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 65: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 66: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 67: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 68: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 69: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 70: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 71: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 72: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 73: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 74: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 75: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 76: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 77: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 78: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 79: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 80: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 81: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 82: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 83: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 84: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 85: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 86: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 87: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 88: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,623 - ERROR - Meme generation failed for chunk 89: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,624 - ERROR - Meme generation failed for chunk 90: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,624 - ERROR - Meme generation failed for chunk 91: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,624 - ERROR - Meme generation failed for chunk 92: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,624 - ERROR - Meme generation failed for chunk 93: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,624 - ERROR - Meme generation failed for chunk 94: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,624 - ERROR - Meme generation failed for chunk 95: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,624 - ERROR - Meme generation failed for chunk 96: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,624 - ERROR - Meme generation failed for chunk 97: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,624 - ERROR - Meme generation failed for chunk 98: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,624 - ERROR - Meme generation failed for chunk 99: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,624 - ERROR - Meme generation failed for chunk 100: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,624 - ERROR - Meme generation failed for chunk 101: 'MemeGenerator' object has no attribute 'generate_meme'
+2025-10-02 11:44:40,625 - INFO - 127.0.0.1 - - [02/Oct/2025 11:44:40] "POST /upload_audio HTTP/1.1" 200 -
+2025-10-02 11:44:51,905 - INFO -  * Detected change in '/Users/advikjaiswal/MindSync Lite/backend/app.py', reloading
+2025-10-02 11:44:52,027 - INFO -  * Restarting with stat
+2025-10-02 11:44:52,704 - INFO - Components initialized successfully
+2025-10-02 11:44:52,707 - INFO - Starting MindSync Lite backend server...
+2025-10-02 11:44:52,737 - WARNING -  * Debugger is active!
+2025-10-02 11:44:52,744 - INFO -  * Debugger PIN: 380-516-937
+2025-10-02 11:44:54,868 - INFO -  * Detected change in '/Users/advikjaiswal/MindSync Lite/backend/app.py', reloading
+2025-10-02 11:44:55,016 - INFO -  * Restarting with stat
+2025-10-02 11:44:55,528 - INFO - Components initialized successfully
+2025-10-02 11:44:55,530 - INFO - Starting MindSync Lite backend server...
+2025-10-02 11:44:55,556 - WARNING -  * Debugger is active!
+2025-10-02 11:44:55,563 - INFO -  * Debugger PIN: 380-516-937
+2025-10-02 11:44:58,805 - INFO - File uploaded: short_test.mp3
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1759385710.686053 1388131 alts_credentials.cc:93] ALTS creds ignored. Not running on GCP and untrusted ALTS is not enabled.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.2025-10-02 11:45:39,831 - INFO - 127.0.0.1 - - [02/Oct/2025 11:45:39] "POST /upload_audio HTTP/1.1" 200 -
+2025-10-02 11:45:46,552 - INFO -  * Detected change in '/Users/advikjaiswal/MindSync Lite/utils/memeify.py', reloading
+
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Error calling Gemini API for meme battle: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-10-02 11:45:48,664 - INFO -  * Restarting with stat
+2025-10-02 11:45:49,539 - INFO - Components initialized successfully
+2025-10-02 11:45:49,541 - INFO - Starting MindSync Lite backend server...
+2025-10-02 11:45:49,571 - WARNING -  * Debugger is active!
+2025-10-02 11:45:49,581 - INFO -  * Debugger PIN: 380-516-937
+2025-10-02 11:45:56,859 - INFO -  * Detected change in '/Users/advikjaiswal/MindSync Lite/backend/app.py', reloading
+2025-10-02 11:45:56,966 - INFO -  * Restarting with stat
+2025-10-02 11:45:57,669 - INFO - Components initialized successfully
+2025-10-02 11:45:57,672 - INFO - Starting MindSync Lite backend server...
+2025-10-02 11:45:57,702 - WARNING -  * Debugger is active!
+2025-10-02 11:45:57,711 - INFO -  * Debugger PIN: 380-516-937
+2025-10-02 11:46:06,670 - INFO - File uploaded: short_test.mp3
+2025-10-02 11:46:19,729 - INFO - 127.0.0.1 - - [02/Oct/2025 11:46:19] "POST /upload_audio HTTP/1.1" 200 -
+2025-10-02 11:46:19,822 - INFO - 127.0.0.1 - - [02/Oct/2025 11:46:19] "GET /get_reels HTTP/1.1" 200 -
+2025-10-02 11:46:25,805 - INFO - 127.0.0.1 - - [02/Oct/2025 11:46:25] "GET /get_posts HTTP/1.1" 200 -
+2025-10-02 11:53:13,432 - INFO -  * Detected change in '/Users/advikjaiswal/MindSync Lite/frontend/streamlit_app.py', reloading
+2025-10-02 11:53:13,575 - INFO -  * Restarting with stat
+2025-10-02 11:53:14,433 - INFO - Components initialized successfully
+2025-10-02 11:53:14,435 - INFO - Starting MindSync Lite backend server...
+2025-10-02 11:53:14,472 - WARNING -  * Debugger is active!
+2025-10-02 11:53:14,483 - INFO -  * Debugger PIN: 380-516-937
+2025-10-02 11:53:37,092 - INFO - 127.0.0.1 - - [02/Oct/2025 11:53:37] "GET /health HTTP/1.1" 200 -
+2025-10-02 11:53:47,868 - INFO - 127.0.0.1 - - [02/Oct/2025 11:53:47] "GET /health HTTP/1.1" 200 -
+2025-10-02 11:54:08,303 - INFO - 127.0.0.1 - - [02/Oct/2025 11:54:08] "GET /health HTTP/1.1" 200 -
+2025-10-02 11:54:21,446 - INFO - 127.0.0.1 - - [02/Oct/2025 11:54:21] "GET /health HTTP/1.1" 200 -
+2025-10-02 11:54:21,568 - INFO - 127.0.0.1 - - [02/Oct/2025 11:54:21] "GET /health HTTP/1.1" 200 -
+2025-10-02 11:54:26,280 - INFO - 127.0.0.1 - - [02/Oct/2025 11:54:26] "GET /health HTTP/1.1" 200 -
+2025-10-02 11:54:28,061 - INFO - 127.0.0.1 - - [02/Oct/2025 11:54:28] "GET /health HTTP/1.1" 200 -
+2025-10-02 11:54:28,588 - INFO - File uploaded: short_test.mp3
+2025-10-02 11:54:40,448 - INFO - 127.0.0.1 - - [02/Oct/2025 11:54:40] "POST /upload_audio HTTP/1.1" 200 -
+2025-10-02 11:54:55,596 - INFO - 127.0.0.1 - - [02/Oct/2025 11:54:55] "GET /health HTTP/1.1" 200 -
+2025-10-02 11:55:47,610 - INFO -  * Detected change in '/Users/advikjaiswal/MindSync Lite/backend/app.py', reloading
+2025-10-02 11:55:47,739 - INFO -  * Restarting with stat
+2025-10-02 11:55:48,542 - INFO - Components initialized successfully
+2025-10-02 11:55:48,544 - INFO - Starting MindSync Lite backend server...
+2025-10-02 11:55:48,575 - WARNING -  * Debugger is active!
+2025-10-02 11:55:48,584 - INFO -  * Debugger PIN: 380-516-937
+2025-10-02 11:55:52,776 - INFO -  * Detected change in '/Users/advikjaiswal/MindSync Lite/frontend/streamlit_app.py', reloading
+2025-10-02 11:55:52,881 - INFO -  * Restarting with stat
+2025-10-02 11:55:53,381 - INFO - Components initialized successfully
+2025-10-02 11:55:53,383 - INFO - Starting MindSync Lite backend server...
+2025-10-02 11:55:53,409 - WARNING -  * Debugger is active!
+2025-10-02 11:55:53,416 - INFO -  * Debugger PIN: 380-516-937
+2025-10-02 11:56:26,184 - INFO - 127.0.0.1 - - [02/Oct/2025 11:56:26] "GET /get_reels HTTP/1.1" 200 -
+2025-10-02 11:56:35,021 - INFO - 127.0.0.1 - - [02/Oct/2025 11:56:35] "GET /get_reels HTTP/1.1" 200 -

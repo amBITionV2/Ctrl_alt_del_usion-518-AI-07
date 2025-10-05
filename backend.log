@@ -1,0 +1,19 @@
+ * Serving Flask app 'app'
+ * Debug mode: on
+2025-10-03 13:21:03,346 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.15:5001
+2025-10-03 13:21:03,346 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-03 13:21:03,347 - INFO -  * Restarting with stat
+2025-10-03 13:21:03,816 - WARNING -  * Debugger is active!
+2025-10-03 13:21:03,823 - INFO -  * Debugger PIN: 359-185-803
+2025-10-03 13:21:12,514 - INFO - 127.0.0.1 - - [03/Oct/2025 13:21:12] "GET /get_reels HTTP/1.1" 200 -
+2025-10-03 13:21:20,188 - INFO - 127.0.0.1 - - [03/Oct/2025 13:21:20] "GET /get_reels HTTP/1.1" 200 -
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1759477881.838862  477092 alts_credentials.cc:93] ALTS creds ignored. Not running on GCP and untrusted ALTS is not enabled.
+2025-10-03 13:21:22,549 - INFO - Meme ideas for chunk 0: []
+2025-10-03 13:21:22,550 - INFO - 127.0.0.1 - - [03/Oct/2025 13:21:22] "POST /upload_audio HTTP/1.1" 200 -
+2025-10-03 13:21:22,580 - INFO - 127.0.0.1 - - [03/Oct/2025 13:21:22] "GET /get_reels HTTP/1.1" 200 -
+/opt/homebrew/Cellar/python@3.12/3.12.11_1/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

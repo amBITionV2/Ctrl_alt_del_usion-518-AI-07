@@ -1,0 +1,55 @@
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://192.168.1.15:8501
+
+  For better performance, install the Watchdog module:
+
+  $ xcode-select --install
+  $ pip install watchdog
+            
+INFO:__main__:Starting MindSync Lite application
+INFO:__main__:Custom CSS loaded successfully
+INFO:data_utils:Making GET request to http://localhost:8080/health
+INFO:data_utils:Request successful: /health
+INFO:__main__:Backend connectivity check passed
+INFO:__main__:Starting MindSync Lite application
+INFO:__main__:Custom CSS loaded successfully
+INFO:data_utils:Making GET request to http://localhost:8080/health
+INFO:data_utils:Request successful: /health
+INFO:__main__:Backend connectivity check passed
+INFO:__main__:Starting MindSync Lite application
+INFO:__main__:Custom CSS loaded successfully
+INFO:data_utils:Making GET request to http://localhost:8080/health
+INFO:data_utils:Request successful: /health
+INFO:__main__:Backend connectivity check passed
+INFO:__main__:Starting MindSync Lite application
+INFO:__main__:Custom CSS loaded successfully
+INFO:data_utils:Making GET request to http://localhost:8080/health
+INFO:data_utils:Request successful: /health
+INFO:__main__:Backend connectivity check passed
+INFO:__main__:Starting MindSync Lite application
+INFO:__main__:Custom CSS loaded successfully
+INFO:data_utils:Making GET request to http://localhost:8080/health
+INFO:data_utils:Request successful: /health
+INFO:__main__:Backend connectivity check passed
+INFO:__main__:Starting MindSync Lite application
+INFO:__main__:Custom CSS loaded successfully
+INFO:data_utils:Making GET request to http://localhost:8080/health
+INFO:data_utils:Request successful: /health
+INFO:__main__:Backend connectivity check passed
+INFO:__main__:Starting MindSync Lite application
+INFO:__main__:Custom CSS loaded successfully
+INFO:data_utils:Making GET request to http://localhost:8080/health
+INFO:data_utils:Request successful: /health
+INFO:__main__:Backend connectivity check passed
+INFO:data_utils:Making POST request to http://localhost:8080/upload_audio
+INFO:data_utils:Request successful: /upload_audio
+INFO:data_utils:Successfully created meme reels!
+INFO:__main__:Starting MindSync Lite application
+INFO:__main__:Custom CSS loaded successfully
+INFO:data_utils:Making GET request to http://localhost:8080/health
+INFO:data_utils:Request successful: /health
+INFO:__main__:Backend connectivity check passed
+  Stopping...
